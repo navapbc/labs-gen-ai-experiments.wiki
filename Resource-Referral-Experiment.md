@@ -24,3 +24,5 @@ Inputs:
 * 5 caller scenarios - each representing different household demographics and resource needs.  For each scenario, we defined the referrals expected to address client needs 
 * Resource databases: [National 211 API](https://apiportal.211.org/) and a spreadsheet of mocked data for NYC.
 
+<img width="1225" alt="image" src="https://github.com/navapbc/labs-gen-ai-experiments/assets/55255674/644cb8ec-45aa-4c68-9443-bccb788041ee">
+
