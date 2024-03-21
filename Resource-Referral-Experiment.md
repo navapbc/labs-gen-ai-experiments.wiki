@@ -20,5 +20,5 @@ so that my client can get support with immediate needs.
 
 Inputs: 
 * 5 caller scenarios - each representing different household demographics and resource needs.  For each scenario, we defined the referrals expected to address client needs 
-* Resource databases: [National 211 API](https://apiportal.211.org/) and BDT’s internal spreadsheet of vetted resources for the state of Michigan, NY [One Degree](https://www.1degree.org/nyc)
+* Resource databases: [National 211 API](https://apiportal.211.org/) and a spreadsheet of mocked data for NYC.
 
